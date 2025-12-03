@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Programming Book",
+    "title": "The Core Java Book",
+    "price": 100,
+    "catagory": "free",
+    "image": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "Web Development Book",
+    "title": "Complete Guide to HTML & CSS",
+    "price": 200,
+    "catagory": "free",
+    "image": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "JavaScript Book",
+    "title": "JavaScript for Beginners",
+    "price": 0,
+    "catagory": "free",
+    "image": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "Data Structures Book",
+    "title": "Mastering Data Structures",
+    "price": 0,
+    "catagory": "free",
+    "image": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Algorithms Book",
+    "title": "Algorithms Simplified",
+    "price": 0,
+    "catagory": "free",
+    "image": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "Python Programming Book",
+    "title": "Learn Python in 30 Days",
+    "price": 0,
+    "catagory": "free",
+    "image": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg"
+  },
+  {
+    "id": 7,
+    "name": "Machine Learning Book",
+    "title": "Machine Learning Essentials",
+    "price": 0,
+    "catagory": "free",
+    "image": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg"
+  },
+  {
+    "id": 8,
+    "name": "React JS Book",
+    "title": "React from Zero to Hero",
+    "price": 0,
+    "catagory": "free",
+    "image": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg"
+  },
+  {
+    "id": 9,
+    "name": "Database Book",
+    "title": "SQL & Database Design",
+    "price": 0,
+    "catagory": "free",
+    "image": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg"
+  },
+  {
+    "id": 10,
+    "name": "Cyber Security Book",
+    "title": "Introduction to Cyber Security",
+    "price": 0,
+    "catagory": "free",
+    "image": "https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg"
+  }
+]
